@@ -9,14 +9,14 @@ repository = "https://github.com/atomicdeploy/PakarController"
 [dependencies]
 # Keep the egui type family coherent with dock, Phosphor and elegance. Upgrade
 # these together; mixing 0.36 and 0.37 produces incompatible Context/Ui types.
-eframe = { version = "0.36.2", features = ["glow", "persistence"] }
-egui-phosphor = { version = "0.14.0", default-features = false, features = ["regular"] }
-egui_dock = { version = "0.21.1", features = ["serde"] }
+eframe = { version = "0.37.0", features = ["glow", "persistence"] }
+egui-phosphor = { version = "0.15.0", default-features = false, features = ["regular"] }
+egui_dock = { version = "0.23.0", features = ["serde"] }
 # Upstream's egui 0.36 line: do not mix the current 0.37 CraftUI with this family.
 craft-ui = { git = "https://github.com/storytold/craft-libs.git", rev = "9c5ebb782eb6dde4c55383737257261a11cc202d" }
-egui-elegance = "=0.16.2"
+egui-elegance = "=0.21.1"
 uuid = { version = "1.26.1", features = ["v4", "serde"] }
-rfd = "0.17.2"
+rfd = "0.18.0"
 reqwest = { version = "0.12.28", default-features = false, features = ["blocking", "json", "multipart", "rustls-tls"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.145"
@@ -26,27 +26,27 @@ tungstenite = { version = "0.30.0", default-features = false, features = ["hands
 sha2 = "0.11.1"
 xcap = "0.9.8"
 image = { version = "0.25.10", default-features = false, features = ["png"] }
-tray-icon = "=0.26.1"
+tray-icon = "=0.28.0"
 crossterm = "0.29.0"
 unicode-width = "0.2.2"
-mdns-sd = "=0.21.6"
+mdns-sd = "=0.22.1"
 socket2 = "0.6.5"
 httparse = "1.10.1"
 network-interface = "2.0.5"
-calamine = "0.37.0"
-rust_xlsxwriter = "0.101.0"
+calamine = "0.40.0"
+rust_xlsxwriter = "0.105.0"
 zip = { version = "9.0.5", default-features = false, features = ["deflate"] }
 
 [target.'cfg(windows)'.dependencies]
 raw-window-handle = "0.6.2"
-windows = { version = "0.62", features = ["Win32_NetworkManagement_WiFi", "Win32_NetworkManagement_Ndis", "Win32_Globalization", "Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_Security", "Win32_System_Console", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_System_RemoteDesktop", "Win32_System_Pipes", "Win32_System_IO", "Win32_Storage_FileSystem", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_Shell_PropertiesSystem", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant"] }
+windows = { version = "0.101", features = ["Win32_NetworkManagement_WiFi", "Win32_NetworkManagement_Ndis", "Win32_Globalization", "Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_UI_WindowsAndMessaging", "Win32_Security", "Win32_System_Console", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_System_RemoteDesktop", "Win32_System_Pipes", "Win32_System_IO", "Win32_Storage_FileSystem", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_Shell_PropertiesSystem", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant"] }
 
 [build-dependencies]
 base64 = "0.23.1"
 image = { version = "0.25.10", default-features = false, features = ["png"] }
 winres = "0.1.12"
 ab_glyph = "0.2"
-egui-phosphor = { version = "0.14.0", default-features = false, features = ["regular"] }
+egui-phosphor = { version = "0.15.0", default-features = false, features = ["regular"] }
 
 # Full dependency PDBs made routine tests consume >10 GiB on Windows.
 # Keep debug assertions and incremental reuse, but opt into symbols only when
